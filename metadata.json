@@ -1,0 +1,6 @@
+{
+  "name": "Rantai Ternak",
+  "description": "Aplikasi pembelajaran digital interaktif Dasar-Dasar Agribisnis Ternak kelas X Fase E SMK tentang alur rantai pasok peternakan dari hulu hingga hilir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
